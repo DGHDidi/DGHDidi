@@ -20,7 +20,6 @@
             <div align="left">
                 <span>QQ : 3193171635</span> <br />
                 <span>Email : </span> <a href="mailto:DGHDidi233@gmail.com">DGHDidi233@gmail.com</a> <br />
-                <span>Twitter : </span> <a href="https://twitter.com/DGH_Didi">@DGH_Didi</a> <br />
 <!--                 <span>Telegram : </span> <a href="https://t.me/DGH_Didi">@DGH_Didi</a> <br /> -->
                 <span>Discord : DGH_Did #8202</span> 
             </div>
